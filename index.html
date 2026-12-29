@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the Fit!?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header id="hero">
+    <form id="search">
+      <strong>What the Fit!?</strong>
+      <input id="city" value="Lahti" aria-label="City">
+      <button>Get weather</button>
+    </form>
+    <p id="status" role="status"></p>
+    <div class="now">
+      <div id="sky"></div>
+      <div><span id="temp"></span><small>Temperature</small></div>
+      <div><span id="feels"></span><small>Feels like</small></div>
+    </div>
+    <label>Play with the temperature
+      <input id="slider" type="range" min="-20" max="30" step="1">
+    </label>
+    <div id="activities" class="chips"></div>
+  </header>
+
+  <section>
+    <h2>1. The app suggests</h2>
+    <div class="meter"><span>Light</span><div id="dots"></div><span>Warm</span></div>
+    <div id="outfit"></div>
+  </section>
+
+  <section>
+    <h2>2. Try it on Otso</h2>
+    <p class="note">Otso feels the weather like you do. Want to wear something else? Tap your own clothes and see how he feels. ★ = suggested</p>
+    <div id="game">
+      <div id="bear"></div>
+      <div>
+        <div id="verdict" role="status"></div>
+        <div class="fitbar"><div id="fit"></div></div>
+        <button id="swap"></button>
+        <button id="back" class="link">↩ Back to the suggestion</button>
+      </div>
+    </div>
+    <div id="closet"></div>
+  </section>
+
+  <section>
+    <h2>3. Wear it and rate it</h2>
+    <div id="feedback">
+      <button data-fb="1" class="cold">Too cold</button>
+      <button data-fb="0" class="good">Just right</button>
+      <button data-fb="-1" class="hot">Too warm</button>
+    </div>
+    <p id="message" role="status"></p>
+  </section>
+
+  <details>
+    <summary>My stats</summary>
+  <section>
+    <h2>Your comfort profile</h2>
+    <p id="summary"></p>
+    <div id="profile"></div>
+    <button id="reset" class="link">Reset learning</button>
+  </section>
+
+  <section>
+    <h2>Adaptability: your results</h2>
+    <div id="results"></div>
+  </section>
+
+  </details>
+
+  <p class="credit">Weather data: Open-Meteo.com</p>
+</main>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script src="diary.js"></script>
+<script src="fitcheck.js"></script>
+</body>
+</html>
